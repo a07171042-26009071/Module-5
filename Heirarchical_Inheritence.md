@@ -103,3 +103,6 @@ Name: Ravi
 Age: 30
 Patient ID: P101
 Disease: Fever
+Result:
+Thus, the Python program to demonstrate Hierarchical Inheritance using the base class Details and derived classes Employee and Patient was successfully executed.
+
